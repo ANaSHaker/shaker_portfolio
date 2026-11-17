@@ -27,6 +27,7 @@ const sources = {
   'delivery-iq': { src: '_store/com.delivery.iq/icon.png' },
   jahiz: { src: '_store/com.jahiz.userApp/icon.png' },
   studygo: { src: '_store/com.study.go/icon.png' },
+  ibdaa: { src: '_store/ios_edu.technolanes.ibdaaApp/ios_icon.png' },
   hamilguide: { src: '_store/com.dalil.elhwamelss/icon.png' },
   legalpal: { src: '_store/com.legalapp.pal/icon.png' },
   devora: { src: 'repos/devora-ecommerce-suite/assets/_src/devora_logo.png', zoom: 1.32 },

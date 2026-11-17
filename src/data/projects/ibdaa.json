@@ -1,0 +1,271 @@
+{
+  "slug": "ibdaa",
+  "order": 9.5,
+  "featured": false,
+  "name": {
+    "en": "Ibdaa",
+    "ar": "إبداع"
+  },
+  "kind": "client",
+  "categories": [
+    "edtech"
+  ],
+  "accent": "#E8186F",
+  "region": {
+    "en": "Iraq",
+    "ar": "العراق"
+  },
+  "period": "2024-2026",
+  "platforms": [
+    "Android",
+    "iOS",
+    "iPad"
+  ],
+  "logo": "img/logos/ibdaa.webp",
+  "tagline": {
+    "en": "Live tutoring for the Iraqi curriculum",
+    "ar": "دروس خصوصية حيّة للمنهج العراقي"
+  },
+  "summary": {
+    "en": "One Flutter app for students, parents, teachers and supervisors in Iraq: live lessons, question banks, exams, homework, real-time chat, a school shop and ZainCash payments, in an Arabic-first interface.",
+    "ar": "تطبيق Flutter واحد للطلاب وأولياء الأمور والمعلمين والمشرفين في العراق: دروس حيّة، وبنوك أسئلة، وامتحانات، وواجبات، ومحادثة فورية، ومتجر مدرسي، والدفع عبر ZainCash، بواجهة عربية أولًا."
+  },
+  "overview": {
+    "en": [
+      "Ibdaa offers interactive private tutoring for the Iraqi ministry curriculum, plus enrichment courses. Students join live lessons with teachers, ask questions, practise with a question bank, sit regular exams and follow detailed progress reports.",
+      "The same app serves four roles: students, parents who link and follow their children, teachers who run lessons, exams and homework, and supervisors who review teachers and courses.",
+      "I owned the Flutter app's development and updates for two years: new features, fixes and store releases on Android, iPhone and iPad. It has been live on Google Play and the App Store since November 2024."
+    ],
+    "ar": [
+      "تقدّم إبداع دروسًا خصوصية تفاعلية للمنهج الوزاري العراقي، إلى جانب دورات إثرائية. يحضر الطالب دروسًا حيّة مع المعلمين، ويطرح أسئلته، ويتدرّب ببنك الأسئلة، ويؤدي امتحانات دورية، ويتابع تقارير مفصّلة عن تقدّمه.",
+      "التطبيق نفسه يخدم أربعة أدوار: الطالب، وولي الأمر الذي يربط أبناءه ويتابعهم، والمعلم الذي يدير الدروس والامتحانات والواجبات، والمشرف الذي يراجع المعلمين والمواد.",
+      "تولّيتُ تطوير تطبيق Flutter وتحديثاته لمدة عامين: ميزات جديدة وإصلاحات وإصدارات على Android و iPhone و iPad. وهو متاح على Google Play و App Store منذ نوفمبر 2024."
+    ]
+  },
+  "role": {
+    "en": [
+      "Flutter developer responsible for the app's development and updates for two years, across all four roles.",
+      "Real-time chat over STOMP WebSockets and push notifications with FCM.",
+      "Payments with ZainCash: cart checkout, student and parent wallets, and teacher withdrawals.",
+      "Store releases on Google Play and the App Store, including versions up to 1.4.0."
+    ],
+    "ar": [
+      "مطوّر Flutter مسؤول عن تطوير التطبيق وتحديثاته لمدة عامين، لكل الأدوار الأربعة.",
+      "محادثة فورية عبر STOMP WebSockets، وإشعارات عبر FCM.",
+      "الدفع عبر ZainCash: إتمام الشراء من السلة، ومحفظة الطالب وولي الأمر، وسحب أرباح المعلم.",
+      "إصدارات المتاجر على Google Play و App Store، ومنها الإصدارات حتى 1.4.0."
+    ]
+  },
+  "challenge": {
+    "en": [
+      "Four products in one app: students, parents, teachers and supervisors each get their own tabs, screens and permissions.",
+      "Iraqi payments: subscriptions, shop orders, wallets and teacher payouts all run through ZainCash.",
+      "An Arabic, right-to-left interface for every role, with live lessons that open in one tap."
+    ],
+    "ar": [
+      "أربعة منتجات في تطبيق واحد: لكل من الطالب وولي الأمر والمعلم والمشرف تبويباته وشاشاته وصلاحياته.",
+      "الدفع في العراق: الاشتراكات وطلبات المتجر والمحافظ وأرباح المعلمين كلها عبر ZainCash.",
+      "واجهة عربية من اليمين لليسار لكل الأدوار، ودروس حيّة تُفتح بضغطة واحدة."
+    ]
+  },
+  "highlights": [
+    {
+      "title": {
+        "en": "Students",
+        "ar": "الطلاب"
+      },
+      "items": {
+        "en": [
+          "Subjects by grade, suggested subjects and a weekly lesson calendar.",
+          "Live lessons, homework, quizzes, contests and a question bank by course.",
+          "A school shop with cart and coupons, favourites and a wallet."
+        ],
+        "ar": [
+          "المواد حسب الصف، ومواد مقترحة، وتقويم أسبوعي للدروس.",
+          "دروس حيّة، وواجبات، واختبارات، ومسابقات، وبنك أسئلة لكل مادة.",
+          "متجر مدرسي بسلة وكوبونات، ومفضلة، ومحفظة."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Teachers and supervisors",
+        "ar": "المعلمون والمشرفون"
+      },
+      "items": {
+        "en": [
+          "Teachers manage subjects, lessons, exams, homework, question banks and students.",
+          "A whiteboard for explaining during lessons, and an earnings screen.",
+          "Supervisors review teacher requests and follow all courses and teachers."
+        ],
+        "ar": [
+          "يدير المعلم المواد والدروس والامتحانات والواجبات وبنوك الأسئلة والطلاب.",
+          "سبّورة للشرح أثناء الدروس، وشاشة للأرباح.",
+          "يراجع المشرف طلبات المعلمين ويتابع كل المواد والمعلمين."
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Parents and community",
+        "ar": "أولياء الأمور والمجتمع"
+      },
+      "items": {
+        "en": [
+          "Parents link a child by scanning a QR code or pasting a link code.",
+          "Real-time chat between students and teachers, plus a forum.",
+          "Push notifications, a help centre and in-app account deletion."
+        ],
+        "ar": [
+          "يربط ولي الأمر حساب ابنه بمسح رمز QR أو لصق رمز الربط.",
+          "محادثة فورية بين الطلاب والمعلمين، ومنتدى.",
+          "إشعارات، ومركز مساعدة، وحذف الحساب من داخل التطبيق."
+        ]
+      }
+    }
+  ],
+  "signature": {
+    "title": {
+      "en": "One app, four roles",
+      "ar": "تطبيق واحد، أربعة أدوار"
+    },
+    "body": {
+      "en": [
+        "After sign-in, the account type decides the whole app: its tabs, home screen and actions.",
+        "A parent links children with a QR code, then follows their lessons and wallet; a teacher runs lessons and exams; a supervisor approves teachers."
+      ],
+      "ar": [
+        "بعد تسجيل الدخول، يحدّد نوع الحساب التطبيق كله: تبويباته وشاشته الرئيسية وإجراءاته.",
+        "يربط ولي الأمر أبناءه برمز QR ثم يتابع دروسهم ومحفظتهم، ويدير المعلم الدروس والامتحانات، ويعتمد المشرف المعلمين."
+      ]
+    },
+    "image": "ibdaa-case-study/assets/screens-app.png"
+  },
+  "engineering": [
+    {
+      "title": {
+        "en": "Real-time chat over STOMP",
+        "ar": "محادثة فورية عبر STOMP"
+      },
+      "body": {
+        "en": "Each conversation subscribes to its own topic on the backend's STOMP broker, so new messages arrive instantly without polling.",
+        "ar": "تشترك كل محادثة في موضوعها الخاص على وسيط STOMP في الخادم، فتصل الرسائل الجديدة فورًا دون استعلام متكرر."
+      }
+    },
+    {
+      "title": {
+        "en": "One wallet flow for three roles",
+        "ar": "مسار محفظة واحد لثلاثة أدوار"
+      },
+      "body": {
+        "en": "Students and parents top up and pay through ZainCash, and teachers request withdrawals of their earnings through the same payment model.",
+        "ar": "يشحن الطالب وولي الأمر ويدفعان عبر ZainCash، ويطلب المعلم سحب أرباحه عبر نموذج الدفع نفسه."
+      }
+    },
+    {
+      "title": {
+        "en": "Parent linking by QR",
+        "ar": "ربط ولي الأمر برمز QR"
+      },
+      "body": {
+        "en": "Each student account has a link code shown as a QR code. The parent scans it, or pastes the code, to add the child to their account.",
+        "ar": "لكل حساب طالب رمز ربط يظهر كرمز QR، يمسحه ولي الأمر أو يلصق الرمز ليضيف ابنه إلى حسابه."
+      }
+    }
+  ],
+  "results": {
+    "en": [
+      "Live on Google Play and on the App Store in the Education category, for iPhone and iPad.",
+      "More than ten store releases between November 2024 and November 2025."
+    ],
+    "ar": [
+      "متاح على Google Play وعلى App Store ضمن فئة التعليم، لأجهزة iPhone و iPad.",
+      "أكثر من عشرة إصدارات على المتاجر بين نوفمبر 2024 ونوفمبر 2025."
+    ]
+  },
+  "metrics": [
+    {
+      "value": "4",
+      "label": {
+        "en": "roles in one app",
+        "ar": "أدوار في تطبيق واحد"
+      }
+    },
+    {
+      "value": "ZainCash",
+      "label": {
+        "en": "Iraqi payments",
+        "ar": "دفع عراقي"
+      }
+    },
+    {
+      "value": "10+",
+      "label": {
+        "en": "store releases",
+        "ar": "إصدارات على المتاجر"
+      }
+    }
+  ],
+  "stack": [
+    "Flutter",
+    "Dart",
+    "GetX",
+    "STOMP WebSockets",
+    "FCM",
+    "ZainCash",
+    "fl_chart",
+    "QR codes"
+  ],
+  "links": [
+    {
+      "type": "play",
+      "label": {
+        "en": "Google Play",
+        "ar": "Google Play"
+      },
+      "url": "https://play.google.com/store/apps/details?id=edu.technolanes.ibdaaApp"
+    },
+    {
+      "type": "appstore",
+      "label": {
+        "en": "App Store",
+        "ar": "App Store"
+      },
+      "url": "https://apps.apple.com/us/app/ibdaa-%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9/id6737433895"
+    },
+    {
+      "type": "web",
+      "label": {
+        "en": "ibdaa-ed.com",
+        "ar": "ibdaa-ed.com"
+      },
+      "url": "https://ibdaa-ed.com/ar"
+    }
+  ],
+  "images": [
+    {
+      "src": "ibdaa-case-study/assets/banner.png",
+      "role": "banner",
+      "alt": {
+        "en": "Ibdaa app on three iPhones",
+        "ar": "تطبيق إبداع على ثلاثة أجهزة iPhone"
+      },
+      "caption": {
+        "en": "Ibdaa, live tutoring for students in Iraq",
+        "ar": "إبداع، دروس حيّة لطلاب العراق"
+      }
+    },
+    {
+      "src": "ibdaa-case-study/assets/screens-app.png",
+      "role": "gallery",
+      "alt": {
+        "en": "Ibdaa screens: suggested subjects, subject details, parent QR linking and cart",
+        "ar": "شاشات إبداع: المواد المقترحة، وتفاصيل المادة، وربط ولي الأمر برمز QR، والسلة"
+      },
+      "caption": {
+        "en": "Suggested subjects, a subject with its schedule, parent linking by QR, and the shop cart",
+        "ar": "المواد المقترحة، ومادة بمواعيدها، وربط ولي الأمر برمز QR، وسلة المتجر"
+      }
+    }
+  ]
+}

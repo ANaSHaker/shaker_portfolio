@@ -359,6 +359,42 @@
    }
   ]
  },
+ "ibdaa-case-study/assets/banner.png": {
+  "w": 1280,
+  "h": 640,
+  "variants": [
+   {
+    "w": 640,
+    "src": "img/ibdaa/banner-640.webp"
+   },
+   {
+    "w": 1024,
+    "src": "img/ibdaa/banner-1024.webp"
+   },
+   {
+    "w": 1280,
+    "src": "img/ibdaa/banner-1280.webp"
+   }
+  ]
+ },
+ "ibdaa-case-study/assets/screens-app.png": {
+  "w": 1600,
+  "h": 900,
+  "variants": [
+   {
+    "w": 640,
+    "src": "img/ibdaa/screens-app-640.webp"
+   },
+   {
+    "w": 1024,
+    "src": "img/ibdaa/screens-app-1024.webp"
+   },
+   {
+    "w": 1600,
+    "src": "img/ibdaa/screens-app-1600.webp"
+   }
+  ]
+ },
  "insurify-case-study/assets/banner.png": {
   "w": 1280,
   "h": 640,
