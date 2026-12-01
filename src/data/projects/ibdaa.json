@@ -15,7 +15,7 @@
     "en": "Iraq",
     "ar": "العراق"
   },
-  "period": "2024-2026",
+  "period": "2024-2025",
   "platforms": [
     "Android",
     "iOS",
@@ -34,23 +34,23 @@
     "en": [
       "Ibdaa offers interactive private tutoring for the Iraqi ministry curriculum, plus enrichment courses. Students join live lessons with teachers, ask questions, practise with a question bank, sit regular exams and follow detailed progress reports.",
       "The same app serves four roles: students, parents who link and follow their children, teachers who run lessons, exams and homework, and supervisors who review teachers and courses.",
-      "I owned the Flutter app's development and updates for two years: new features, fixes and store releases on Android, iPhone and iPad. It has been live on Google Play and the App Store since November 2024."
+      "I owned the Flutter app's development and updates for a year: new features, fixes and store releases on Android, iPhone and iPad. It has been live on Google Play and the App Store since November 2024."
     ],
     "ar": [
       "تقدّم إبداع دروسًا خصوصية تفاعلية للمنهج الوزاري العراقي، إلى جانب دورات إثرائية. يحضر الطالب دروسًا حيّة مع المعلمين، ويطرح أسئلته، ويتدرّب ببنك الأسئلة، ويؤدي امتحانات دورية، ويتابع تقارير مفصّلة عن تقدّمه.",
       "التطبيق نفسه يخدم أربعة أدوار: الطالب، وولي الأمر الذي يربط أبناءه ويتابعهم، والمعلم الذي يدير الدروس والامتحانات والواجبات، والمشرف الذي يراجع المعلمين والمواد.",
-      "تولّيتُ تطوير تطبيق Flutter وتحديثاته لمدة عامين: ميزات جديدة وإصلاحات وإصدارات على Android و iPhone و iPad. وهو متاح على Google Play و App Store منذ نوفمبر 2024."
+      "تولّيتُ تطوير تطبيق Flutter وتحديثاته لمدة عام: ميزات جديدة وإصلاحات وإصدارات على Android و iPhone و iPad. وهو متاح على Google Play و App Store منذ نوفمبر 2024."
     ]
   },
   "role": {
     "en": [
-      "Flutter developer responsible for the app's development and updates for two years, across all four roles.",
+      "Flutter developer responsible for the app's development and updates for a year, across all four roles.",
       "Real-time chat over STOMP WebSockets and push notifications with FCM.",
       "Payments with ZainCash: cart checkout, student and parent wallets, and teacher withdrawals.",
       "Store releases on Google Play and the App Store, including versions up to 1.4.0."
     ],
     "ar": [
-      "مطوّر Flutter مسؤول عن تطوير التطبيق وتحديثاته لمدة عامين، لكل الأدوار الأربعة.",
+      "مطوّر Flutter مسؤول عن تطوير التطبيق وتحديثاته لمدة عام، لكل الأدوار الأربعة.",
       "محادثة فورية عبر STOMP WebSockets، وإشعارات عبر FCM.",
       "الدفع عبر ZainCash: إتمام الشراء من السلة، ومحفظة الطالب وولي الأمر، وسحب أرباح المعلم.",
       "إصدارات المتاجر على Google Play و App Store، ومنها الإصدارات حتى 1.4.0."
