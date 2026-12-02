@@ -1,16 +1,16 @@
 {
   "pdf": "cv/Mahmoud_Shaker_Flutter_CV.pdf",
-  "sizeKb": 90,
+  "sizeKb": 71,
   "pages": [
     {
       "src": "cv/page-1.webp",
-      "width": 1406,
-      "height": 1988
+      "width": 1241,
+      "height": 1754
     },
     {
       "src": "cv/page-2.webp",
-      "width": 1406,
-      "height": 1988
+      "width": 1241,
+      "height": 1754
     }
   ]
 }
