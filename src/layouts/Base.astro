@@ -10,6 +10,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import BottomNav from '../components/BottomNav.astro';
+import Analytics from '../components/Analytics.astro';
 import { dir, t, url, type Lang } from '../i18n';
 import { links, profile } from '../data/site';
 
@@ -95,6 +96,7 @@ const personLd = {
         try { localStorage.setItem('lang', d.lang); } catch (e) {}
       })();
     </script>
+    <Analytics lang={lang} path={path} />
     <slot name="head" />
   </head>
   <body class="bg-bg text-ink antialiased" style={accent ? `--accent:${accent}` : undefined}>

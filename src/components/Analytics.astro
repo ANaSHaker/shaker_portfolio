@@ -1,0 +1,138 @@
+---
+/**
+ * Loads Google Analytics 4 and Microsoft Clarity, and reports what visitors do:
+ * contact clicks (WhatsApp, email, LinkedIn…), store links, CV views and downloads,
+ * project opens, filters, gallery opens, language and theme switches, and scroll depth.
+ * Every event goes to both tools, so GA4 counts it and Clarity can filter recordings by it.
+ */
+import { analytics } from '../data/analytics';
+
+interface Props {
+  lang: string;
+  /** Path after /<lang>/, e.g. "", "cv/", "projects/talabatek/". */
+  path: string;
+}
+const { lang, path } = Astro.props;
+const { clarityId, gaId, googleSiteVerification, bingSiteVerification } = analytics;
+const project = (path.match(/^projects\/([^/]+)/) || [])[1] ?? '';
+const pageType = path === '' ? 'home' : project ? 'project' : path.replace(/\/$/, '') || 'other';
+const cfg = { clarityId, gaId, lang, pageType, project };
+---
+
+{googleSiteVerification && <meta name="google-site-verification" content={googleSiteVerification} />}
+{bingSiteVerification && <meta name="msvalidate.01" content={bingSiteVerification} />}
+{
+  (clarityId || gaId) && (
+    <script is:inline define:vars={{ cfg }}>
+      (function () {
+        var q = location.search, h = location.hostname;
+        try {
+          if (/[?&]notrack/.test(q)) localStorage.setItem('notrack', '1');
+          if (/[?&]track(=|&|$)/.test(q)) localStorage.removeItem('notrack');
+          if (localStorage.getItem('notrack')) return;
+        } catch (e) {}
+        if (/[?&]shot/.test(q) || h === 'localhost' || h === '127.0.0.1' || navigator.webdriver) return;
+
+        var theme = document.documentElement.dataset.theme || '';
+        var w = window;
+
+        if (cfg.gaId) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + cfg.gaId;
+          document.head.appendChild(s);
+          w.dataLayer = w.dataLayer || [];
+          w.gtag = function () { w.dataLayer.push(arguments); };
+          w.gtag('js', new Date());
+          w.gtag('set', 'user_properties', { site_language: cfg.lang, theme: theme });
+          w.gtag('config', cfg.gaId, {
+            content_group: cfg.pageType,
+            page_language: cfg.lang,
+            project: cfg.project || undefined,
+          });
+        }
+
+        if (cfg.clarityId) {
+          (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+            t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+          })(w, document, 'clarity', 'script', cfg.clarityId);
+          w.clarity('set', 'lang', cfg.lang);
+          w.clarity('set', 'page_type', cfg.pageType);
+          w.clarity('set', 'theme', theme);
+          if (cfg.project) w.clarity('set', 'project', cfg.project);
+        }
+
+        /** One call, both tools. */
+        function track(name, params) {
+          params = params || {};
+          if (w.gtag) w.gtag('event', name, params);
+          if (w.clarity) {
+            w.clarity('event', name);
+            for (var k in params) if (params[k] != null && params[k] !== '') w.clarity('set', name + '_' + k, String(params[k]));
+          }
+        }
+        w.track = track;
+
+        function linkKind(href) {
+          if (/wa\.me|whatsapp/i.test(href)) return ['contact_click', { method: 'whatsapp' }];
+          if (/^mailto:/i.test(href)) return ['contact_click', { method: 'email' }];
+          if (/^tel:/i.test(href)) return ['contact_click', { method: 'phone' }];
+          if (/linkedin\.com/i.test(href)) return ['social_click', { network: 'linkedin' }];
+          if (/khamsat\.com/i.test(href)) return ['social_click', { network: 'khamsat' }];
+          if (/mostaql\.com/i.test(href)) return ['social_click', { network: 'mostaql' }];
+          if (/play\.google\.com/i.test(href)) return ['store_click', { store: 'google_play' }];
+          if (/apps\.apple\.com|itunes\.apple\.com/i.test(href)) return ['store_click', { store: 'app_store' }];
+          if (/github\.com/i.test(href)) return ['github_click', {}];
+          if (/\.pdf(\?|#|$)/i.test(href)) return ['cv_open', {}];
+          return null;
+        }
+
+        document.addEventListener('click', function (e) {
+          var t = e.target;
+          if (!t || !t.closest) return;
+
+          var a = t.closest('a[href]');
+          if (a) {
+            var href = a.getAttribute('href') || '';
+            var k = linkKind(href);
+            if (k) {
+              var p = k[1];
+              if (k[0] === 'cv_open' && a.hasAttribute('download')) k[0] = 'cv_download';
+              p.link_url = a.href;
+              if (cfg.project) p.project = cfg.project;
+              track(k[0], p);
+              return;
+            }
+            if (a.hasAttribute('data-lang-switch')) return track('language_switch', { to: a.getAttribute('data-lang-switch') });
+            var m = href.match(/\/projects\/([^/?#]+)/);
+            if (m && a.host === location.host) return track('project_open', { project: m[1], from: cfg.pageType });
+            if (/\/cv\/?$/.test(href)) return track('cv_page_open', { from: cfg.pageType });
+            return;
+          }
+
+          var f = t.closest('[data-filter]');
+          if (f) return track('filter_projects', { category: f.getAttribute('data-filter') });
+          if (t.closest('[data-lightbox]')) return track('gallery_open', { project: cfg.project });
+          if (t.closest('[data-theme-toggle]')) {
+            setTimeout(function () { track('theme_switch', { to: document.documentElement.dataset.theme }); }, 50);
+          }
+        }, true);
+
+        // Scroll depth (GA4 only reports 90% on its own).
+        var marks = [25, 50, 75, 100], sent = {};
+        addEventListener('scroll', function () {
+          var de = document.documentElement;
+          var pct = ((de.scrollTop + innerHeight) / de.scrollHeight) * 100;
+          for (var i = 0; i < marks.length; i++) {
+            if (pct >= marks[i] - 1 && !sent[marks[i]]) {
+              sent[marks[i]] = 1;
+              track('scroll_depth', { percent: marks[i] });
+            }
+          }
+        }, { passive: true });
+      })();
+    </script>
+  )
+}

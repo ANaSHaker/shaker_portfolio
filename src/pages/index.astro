@@ -1,5 +1,6 @@
 ---
 import { url } from '../i18n';
+import { analytics } from '../data/analytics';
 const en = url('en/');
 const ar = url('ar/');
 ---
@@ -15,6 +16,8 @@ const ar = url('ar/');
     <link rel="alternate" hreflang="en" href={Astro.site + en.slice(1)} />
     <link rel="alternate" hreflang="ar" href={Astro.site + ar.slice(1)} />
     <meta name="robots" content="noindex" />
+    {analytics.googleSiteVerification && <meta name="google-site-verification" content={analytics.googleSiteVerification} />}
+    {analytics.bingSiteVerification && <meta name="msvalidate.01" content={analytics.bingSiteVerification} />}
     <style>html{background:#05070f;color-scheme:dark}</style>
     <script is:inline define:vars={{ en, ar }}>
       var pick = null;
