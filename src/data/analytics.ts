@@ -9,8 +9,8 @@
  * ?notrack to stop counting your own visits on that browser; ?track turns it back on).
  */
 export const analytics = {
-  clarityId: '',
-  gaId: '',
+  clarityId: 'zpf7014o84',
+  gaId: 'G-8EP29R6LNL',
   googleSiteVerification: 'rlRTR4t2RFUBR1tjKsISe0_XWQzOALGlTOyo4AN6kHE',
   bingSiteVerification: '',
 };
